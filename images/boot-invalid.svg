@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="732" viewBox="0 0 760 732" role="img"><title>有効なプログラムなし</title><rect width="760" height="732" fill="white" rx="14"/><g font-family="Noto Sans CJK JP, Yu Gothic, sans-serif" text-anchor="middle"><rect x="48.0" y="22.0" width="288" height="64" rx="10" stroke="#708599" fill="#f1f5f9"/>
+<text x="192" y="60" font-size="18" fill="#13334b">有効なプログラムなし</text>
+<path d="M192 86 L192 132" stroke="#38546b" stroke-width="2"/><polygon points="0,0 -5,-10 5,-10" transform="translate(192 132)" fill="#38546b"/>
+<path d="M192 132 l170 68 -170 68 -170 -68 Z" fill="#fff6db" stroke="#b98525"/>
+<text x="192" y="194" font-size="18" fill="#13334b">60秒以内に</text>
+<text x="192" y="218" font-size="18" fill="#13334b">USB認識完了？</text>
+<path d="M362 200 L470 200" stroke="#38546b" stroke-width="2"/><polygon points="0,0 -10,-5 -10,5" transform="translate(470 200)" fill="#38546b"/>
+<text x="416" y="187" font-size="16" fill="#13334b">いいえ</text>
+<rect x="470.0" y="160.0" width="264" height="80" rx="10" stroke="#708599" fill="#f1f5f9"/>
+<text x="602" y="194" font-size="18" fill="#13334b">起動要求をクリアして</text>
+<text x="602" y="218" font-size="18" fill="#13334b">リセットし、再試行</text>
+<path d="M192 268 L192 324" stroke="#38546b" stroke-width="2"/><polygon points="0,0 -5,-10 5,-10" transform="translate(192 324)" fill="#38546b"/>
+<text x="231" y="302.0" font-size="16" fill="#13334b">はい</text>
+<path d="M192 324 l170 68 -170 68 -170 -68 Z" fill="#fff6db" stroke="#b98525"/>
+<text x="192" y="398" font-size="18" fill="#13334b">JDFUで起動？</text>
+<path d="M362 392 L470 392" stroke="#38546b" stroke-width="2"/><polygon points="0,0 -10,-5 -10,5" transform="translate(470 392)" fill="#38546b"/>
+<text x="416" y="379" font-size="16" fill="#13334b">はい</text>
+<rect x="470.0" y="352.0" width="264" height="80" rx="10" stroke="#305fa8" fill="#e5efff"/>
+<text x="602" y="386" font-size="18" fill="#13334b">認識完了の約0.2秒後に</text>
+<text x="602" y="410" font-size="18" fill="#13334b">書き込みモードへ</text>
+<path d="M192 460 L192 516" stroke="#38546b" stroke-width="2"/><polygon points="0,0 -5,-10 5,-10" transform="translate(192 516)" fill="#38546b"/>
+<text x="231" y="494.0" font-size="16" fill="#13334b">いいえ</text>
+<rect x="32.0" y="516.0" width="320" height="80" rx="10" stroke="#708599" fill="#f1f5f9"/>
+<text x="192" y="550" font-size="18" fill="#13334b">書き込み要求または</text>
+<text x="192" y="574" font-size="18" fill="#13334b">待機開始から60秒経過を待つ</text>
+<path d="M192 596 L192 642" stroke="#38546b" stroke-width="2"/><polygon points="0,0 -5,-10 5,-10" transform="translate(192 642)" fill="#38546b"/>
+<rect x="48.0" y="642.0" width="288" height="64" rx="10" stroke="#305fa8" fill="#e5efff"/>
+<text x="192" y="680" font-size="18" fill="#13334b">書き込みモードへ</text></g></svg>

@@ -1,0 +1,8 @@
+# ROMダンプには他社のソフトが、.jsonにはライトの鍵が含まれるので、公開しない
+backups/
+*.bin
+*.json
+refs/
+build/
+__pycache__/
+.venv/

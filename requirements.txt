@@ -1,0 +1,4 @@
+crcmod
+pyyaml
+hidapi
+pyserial

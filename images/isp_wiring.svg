@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 780" width="1120" height="780" role="img" font-family="'Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP',Meiryo,sans-serif"><title>ISP用ケーブルの回路図: USB延長ケーブルを切断し、Raspberry Pi Picoを割り込ませる</title><rect width="1120" height="780" fill="#fff"/>
+<rect x="50" y="90" width="170" height="320" rx="4" fill="#f6f8fa" stroke="#222" stroke-width="2.5"/>
+<text x="135" y="50" text-anchor="middle" font-size="17" fill="#222">USB延長ケーブル</text>
+<text x="135" y="76" text-anchor="middle" font-size="17" fill="#222">オス側 → パソコンへ</text>
+<rect x="900" y="90" width="170" height="320" rx="4" fill="#f6f8fa" stroke="#222" stroke-width="2.5"/>
+<text x="985" y="50" text-anchor="middle" font-size="17" fill="#222">USB延長ケーブル</text>
+<text x="985" y="76" text-anchor="middle" font-size="17" fill="#222">メス側 → ライトを挿す</text>
+<text x="208" y="136" text-anchor="end" font-size="17" fill="#222">GND</text>
+<text x="912" y="136" text-anchor="start" font-size="17" fill="#222">GND</text>
+<text x="208" y="216" text-anchor="end" font-size="17" fill="#222">D+</text>
+<text x="912" y="216" text-anchor="start" font-size="17" fill="#222">D+</text>
+<text x="208" y="296" text-anchor="end" font-size="17" fill="#222">D-</text>
+<text x="912" y="296" text-anchor="start" font-size="17" fill="#222">D-</text>
+<text x="208" y="376" text-anchor="end" font-size="17" fill="#222">VBUS</text>
+<text x="912" y="376" text-anchor="start" font-size="17" fill="#222">VBUS</text>
+<polyline points="220,130 900,130" fill="none" stroke="#222" stroke-width="2.5"/>
+<polyline points="220,210 900,210" fill="none" stroke="#222" stroke-width="2.5"/>
+<polyline points="220,290 900,290" fill="none" stroke="#222" stroke-width="2.5"/>
+<polyline points="220,370 285,370" fill="none" stroke="#222" stroke-width="2.5"/>
+<polyline points="277,361 295,379" fill="none" stroke="#d1242f" stroke-width="3.5"/>
+<polyline points="277,379 295,361" fill="none" stroke="#d1242f" stroke-width="3.5"/>
+<text x="286" y="404" text-anchor="middle" font-size="16" fill="#d1242f">切断したまま</text>
+<text x="286" y="425" text-anchor="middle" font-size="14" fill="#d1242f">（どこにもつながない）</text>
+<rect x="330" y="600" width="560" height="120" rx="4" fill="#f6f8fa" stroke="#222" stroke-width="2.5"/>
+<text x="610" y="685" text-anchor="middle" font-size="19" fill="#222">Raspberry Pi Pico（RP2040）</text>
+<text x="610" y="708" text-anchor="middle" font-size="15" fill="#222">PicoのUSB端子は、別のケーブルでパソコンへつなぐ</text>
+<text x="380" y="626" text-anchor="middle" font-size="15" fill="#222">GND</text>
+<text x="380" y="646" text-anchor="middle" font-size="13" fill="#57606a">38番</text>
+<polyline points="380,600 380,570" fill="none" stroke="#222" stroke-width="2.5"/>
+<polyline points="380,570 345,570 345,578" fill="none" stroke="#222" stroke-width="2.5"/>
+<polyline points="329,578 361,578" fill="none" stroke="#222" stroke-width="2.5"/>
+<polyline points="335,584 355,584" fill="none" stroke="#222" stroke-width="2.5"/>
+<polyline points="341,590 349,590" fill="none" stroke="#222" stroke-width="2.5"/>
+<polyline points="250,130 250,152" fill="none" stroke="#222" stroke-width="2.5"/>
+<polyline points="234,152 266,152" fill="none" stroke="#222" stroke-width="2.5"/>
+<polyline points="240,158 260,158" fill="none" stroke="#222" stroke-width="2.5"/>
+<polyline points="246,164 254,164" fill="none" stroke="#222" stroke-width="2.5"/>
+<circle cx="250" cy="130" r="5" fill="#222"/>
+<text x="480" y="626" text-anchor="middle" font-size="15" fill="#222">GP26</text>
+<text x="480" y="646" text-anchor="middle" font-size="13" fill="#57606a">31番</text>
+<polyline points="480,600 480,520" fill="none" stroke="#222" stroke-width="2.5"/>
+<rect x="469" y="460" width="22" height="60" rx="4" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="460" y="486" text-anchor="end" font-size="16" fill="#222">R1</text>
+<text x="460" y="506" text-anchor="end" font-size="16" fill="#222">100Ω</text>
+<polyline points="480,460 480,301" fill="none" stroke="#222" stroke-width="2.5"/>
+<path d="M480 301 A11 11 0 0 1 480 279" fill="none" stroke="#222" stroke-width="2.5"/>
+<polyline points="480,279 480,210" fill="none" stroke="#222" stroke-width="2.5"/>
+<circle cx="480" cy="210" r="5" fill="#222"/>
+<text x="580" y="626" text-anchor="middle" font-size="15" fill="#222">GP27</text>
+<text x="580" y="646" text-anchor="middle" font-size="13" fill="#57606a">32番</text>
+<polyline points="580,600 580,520" fill="none" stroke="#222" stroke-width="2.5"/>
+<rect x="569" y="460" width="22" height="60" rx="4" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="560" y="486" text-anchor="end" font-size="16" fill="#222">R2</text>
+<text x="560" y="506" text-anchor="end" font-size="16" fill="#222">100Ω</text>
+<polyline points="580,460 580,290" fill="none" stroke="#222" stroke-width="2.5"/>
+<circle cx="580" cy="290" r="5" fill="#222"/>
+<text x="660" y="626" text-anchor="middle" font-size="15" fill="#222">GP16</text>
+<text x="660" y="646" text-anchor="middle" font-size="13" fill="#57606a">21番</text>
+<polyline points="660,600 660,550" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="712" y="626" text-anchor="middle" font-size="15" fill="#222">GP17</text>
+<text x="712" y="646" text-anchor="middle" font-size="13" fill="#57606a">22番</text>
+<polyline points="712,600 712,550" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="764" y="626" text-anchor="middle" font-size="15" fill="#222">GP18</text>
+<text x="764" y="646" text-anchor="middle" font-size="13" fill="#57606a">24番</text>
+<polyline points="764,600 764,550" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="816" y="626" text-anchor="middle" font-size="15" fill="#222">GP19</text>
+<text x="816" y="646" text-anchor="middle" font-size="13" fill="#57606a">25番</text>
+<polyline points="816,600 816,550" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="868" y="626" text-anchor="middle" font-size="15" fill="#222">GP28</text>
+<text x="868" y="646" text-anchor="middle" font-size="13" fill="#57606a">34番</text>
+<polyline points="868,600 868,550" fill="none" stroke="#222" stroke-width="2.5"/>
+<polyline points="660,550 868,550" fill="none" stroke="#222" stroke-width="2.5"/>
+<circle cx="712" cy="550" r="5" fill="#222"/>
+<circle cx="764" cy="550" r="5" fill="#222"/>
+<circle cx="816" cy="550" r="5" fill="#222"/>
+<polyline points="764,550 764,370 900,370" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="782" y="455" text-anchor="start" font-size="16" fill="#222">ライトの電源</text>
+<text x="782" y="477" text-anchor="start" font-size="14" fill="#222">（Picoから約3.3Vを供給）</text>
+<text x="782" y="499" text-anchor="start" font-size="14" fill="#222">GP28は電圧の監視用</text>
+<text x="560" y="758" text-anchor="middle" font-size="15" fill="#222">黒い丸は接続点です。半円でまたいでいる所（D+の縦線とD-の横線）は、つながっていません。</text>
+</svg>

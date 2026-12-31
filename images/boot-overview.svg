@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="720" viewBox="0 0 760 720" role="img"><title>改造前とブートローダー導入後の通常起動</title><rect width="760" height="720" fill="white" rx="14"/><g font-family="Noto Sans CJK JP, Yu Gothic, sans-serif" text-anchor="middle"><rect x="48.0" y="22.0" width="288" height="64" rx="10" stroke="#708599" fill="#f1f5f9"/>
+<text x="192" y="60" font-size="18" fill="#13334b">電源投入</text>
+<path d="M192 86 L192 128" stroke="#38546b" stroke-width="2"/><polygon points="0,0 -5,-10 5,-10" transform="translate(192 128)" fill="#38546b"/>
+<rect x="48.0" y="128.0" width="288" height="64" rx="10" stroke="#708599" fill="#f1f5f9"/>
+<text x="192" y="166" font-size="18" fill="#13334b">マスクROM内の起動コード</text>
+<path d="M192 192 L192 234" stroke="#38546b" stroke-width="2"/><polygon points="0,0 -5,-10 5,-10" transform="translate(192 234)" fill="#38546b"/>
+<rect x="48.0" y="234.0" width="288" height="64" rx="10" stroke="#708599" fill="#f1f5f9"/>
+<text x="192" y="272" font-size="18" fill="#13334b">Jieli製の起動プログラム</text>
+<path d="M192 298 L192 340" stroke="#38546b" stroke-width="2"/><polygon points="0,0 -5,-10 5,-10" transform="translate(192 340)" fill="#38546b"/>
+<text x="231" y="325.0" font-size="16" fill="#13334b">導入後</text>
+<rect x="48.0" y="340.0" width="288" height="64" rx="10" stroke="#708599" fill="#f1f5f9"/>
+<text x="192" y="378" font-size="18" fill="#13334b">独自ブートローダー</text>
+<path d="M336 266 L470 266" stroke="#38546b" stroke-width="2"/><polygon points="0,0 -10,-5 -10,5" transform="translate(470 266)" fill="#38546b"/>
+<text x="403" y="252" font-size="16" fill="#13334b">改造前</text>
+<rect x="470.0" y="234.0" width="264" height="64" rx="10" stroke="#127965" fill="#dcf6ed"/>
+<text x="602" y="272" font-size="18" fill="#13334b">音声認識プログラムを起動</text>
+<path d="M192 404 L192 448" stroke="#38546b" stroke-width="2"/><polygon points="0,0 -5,-10 5,-10" transform="translate(192 448)" fill="#38546b"/>
+<path d="M192 448 l170 68 -170 68 -170 -68 Z" fill="#fff6db" stroke="#b98525"/>
+<text x="192" y="510" font-size="18" fill="#13334b">PCから</text>
+<text x="192" y="534" font-size="18" fill="#13334b">書き込み要求あり？</text>
+<path d="M362 516 L470 516" stroke="#38546b" stroke-width="2"/><polygon points="0,0 -10,-5 -10,5" transform="translate(470 516)" fill="#38546b"/>
+<text x="416" y="503" font-size="16" fill="#13334b">はい</text>
+<rect x="470.0" y="476.0" width="264" height="80" rx="10" stroke="#305fa8" fill="#e5efff"/>
+<text x="602" y="522" font-size="18" fill="#13334b">書き込みモードへ</text>
+<path d="M192 584 L192 632" stroke="#38546b" stroke-width="2"/><polygon points="0,0 -5,-10 5,-10" transform="translate(192 632)" fill="#38546b"/>
+<text x="231" y="614.0" font-size="16" fill="#13334b">いいえ</text>
+<rect x="48.0" y="632.0" width="288" height="64" rx="10" stroke="#127965" fill="#dcf6ed"/>
+<text x="192" y="670" font-size="18" fill="#13334b">ユーザープログラムを起動</text></g></svg>

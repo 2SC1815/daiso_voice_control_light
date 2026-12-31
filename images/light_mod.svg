@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" font-family="'Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP',Meiryo,sans-serif"><title>ライトの改造: USB端子のD+、D-とICの12番、11番ピンを配線する</title><rect width="960" height="420" fill="#fff"/>
+<rect x="50" y="70" width="170" height="290" rx="4" fill="#f6f8fa" stroke="#222" stroke-width="2.5"/>
+<text x="135" y="55" text-anchor="middle" font-size="17" fill="#222">USB端子（ライト側）</text>
+<rect x="740" y="70" width="170" height="290" rx="4" fill="#f6f8fa" stroke="#222" stroke-width="2.5"/>
+<text x="825" y="55" text-anchor="middle" font-size="17" fill="#222">IC（VB6816D）</text>
+<text x="208" y="116" text-anchor="end" font-size="17" fill="#222">VBUS</text>
+<text x="752" y="116" text-anchor="start" font-size="17" fill="#222">電源</text>
+<text x="208" y="186" text-anchor="end" font-size="17" fill="#222">D-</text>
+<text x="752" y="186" text-anchor="start" font-size="17" fill="#222">11　D-</text>
+<text x="208" y="256" text-anchor="end" font-size="17" fill="#222">D+</text>
+<text x="752" y="256" text-anchor="start" font-size="17" fill="#222">12　D+</text>
+<text x="208" y="326" text-anchor="end" font-size="17" fill="#222">GND</text>
+<text x="752" y="326" text-anchor="start" font-size="17" fill="#222">GND</text>
+<rect x="400" y="88" width="160" height="44" rx="4" fill="#fff" stroke="#8c959f" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="480" y="116" text-anchor="middle" font-size="15" fill="#57606a">基板の既存回路</text>
+<polyline points="220,110 400,110" fill="none" stroke="#8c959f" stroke-width="2.5"/>
+<polyline points="560,110 740,110" fill="none" stroke="#8c959f" stroke-width="2.5"/>
+<polyline points="220,320 740,320" fill="none" stroke="#8c959f" stroke-width="2.5"/>
+<polyline points="220,180 740,180" fill="none" stroke="#d1242f" stroke-width="4"/>
+<circle cx="220" cy="180" r="5" fill="#d1242f"/>
+<circle cx="740" cy="180" r="5" fill="#d1242f"/>
+<polyline points="220,250 740,250" fill="none" stroke="#d1242f" stroke-width="4"/>
+<circle cx="220" cy="250" r="5" fill="#d1242f"/>
+<circle cx="740" cy="250" r="5" fill="#d1242f"/>
+<text x="480" y="168" text-anchor="middle" font-size="17" fill="#d1242f">追加する配線（D-）</text>
+<text x="480" y="238" text-anchor="middle" font-size="17" fill="#d1242f">追加する配線（D+）</text>
+<text x="480" y="308" text-anchor="middle" font-size="15" fill="#57606a">既存の配線</text>
+<text x="480" y="400" text-anchor="middle" font-size="16" fill="#222">赤い2本だけをはんだ付けで追加します。灰色は、もともと基板にある配線です。</text>
+</svg>
