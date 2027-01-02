@@ -1,5 +1,8 @@
 # ROMダンプには他社のソフトが、.jsonにはライトの鍵が含まれるので、公開しない
 backups/
+# 自分の声の録音と、それで学習した重み
+recordings/
+voice/my_*
 *.bin
 *.json
 refs/

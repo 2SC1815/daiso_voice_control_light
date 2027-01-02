@@ -40,6 +40,9 @@ cdc_config:                           /* SET_CONFIGURATION */
 	call cdc_rx_reset
 	r0 = 2
 	call cdc_tx_reset
+	.ifdef CDC_COMPOSITE
+	call more_config
+	.endif
 	{pc, r4} = [sp++]
 
 clear_halt:                           /* CLEAR_FEATURE(端点)。PCはトグルを0に戻すので、こちらも合わせる */
@@ -139,8 +142,9 @@ cdc_poll:
 
 /* ---- ディスクリプタ ---- */
 	.balign 4
+	.ifndef CDC_COMPOSITE         /* 組み合わせるときは、使う側が d_device と d_config を用意する */
 d_device:                             /* VID/PIDは試作用の番号。製品には使わない */
-	.byte 18, 1, 0x10, 0x01, 2, 0, 0, 64, 0xFE, 0xCA, 0x01, 0x40, 0x00, 0x01, 1, 2, 0, 1
+	.byte 18, 1, 0x10, 0x01, 2, 0, 0, 64, 0xFE, 0xCA, CDC_PID & 0xFF, CDC_PID >> 8, 0x00, 0x01, 1, 2, 0, 1
 d_config:
 	.byte 9, 2, d_config_end - d_config, 0, 2, 1, 0, 0x80, 200
 	.byte 9, 4, 0, 0, 1, 2, 2, 1, 0       /* 制御用 */
@@ -153,6 +157,7 @@ d_config:
 	.byte 7, 5, 0x01, 2, 64, 0, 0
 	.byte 7, 5, 0x81, 2, 64, 0, 0
 d_config_end:
+	.endif
 d_str0:
 	.byte 4, 3, 0x09, 0x04
 d_str1:
@@ -160,5 +165,9 @@ d_str1:
 	.byte 'v',0, 'o',0, 'i',0, 'c',0, 'e',0, '-',0, 'l',0, 'i',0, 'g',0, 'h',0, 't',0
 d_str2:
 	.byte d_str_end - d_str2, 3
+	.ifdef CDC_OWN_NAME
+	CDC_NAME
+	.else
 	.byte 'C',0, 'O',0, 'M',0, ' ',0, 'l',0, 'i',0, 'g',0, 'h',0, 't',0
+	.endif
 d_str_end:

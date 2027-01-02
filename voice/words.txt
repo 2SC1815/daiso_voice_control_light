@@ -1,0 +1,94 @@
+# 聞き取る言葉と、送るキーの設定。行の先頭が # なら説明。区切りは空白
+# 言葉(wake と cmd)を変えたら、学習し直す(docs/voice.md)。キーの割り当てだけなら、学習は要らない
+
+# key 名前 HIDの番号 [repeat]
+#   番号は、USB-IFの HID Usage Tables にある Consumer Page のもの。最大8種類
+#   repeat を付けると、1回の声で続けて押す(回数は、COMポートの命令 V で変えられる。最初は5回)
+key PLAY/PAUSE  0xCD
+key NEXT        0xB5
+key PREVIOUS    0xB6
+key VOLUME_UP   0xE9 repeat
+key VOLUME_DOWN 0xEA repeat
+
+# wake 言葉 表示名    最初に呼びかける言葉。1つだけ。表示名はCOMポートに出す英数字
+wake コンピューター computer
+
+# cmd 言葉 表示名 キーの名前    いくつかの言葉を、同じキーに割り当ててもよい
+cmd 開始 kaishi PLAY/PAUSE
+cmd スタート start PLAY/PAUSE
+cmd 再生 saisei PLAY/PAUSE
+cmd 停止 teishi PLAY/PAUSE
+cmd ストップ stop PLAY/PAUSE
+cmd 次へ tsugie NEXT
+cmd 前へ maee PREVIOUS
+cmd 音量アップ onryo-up VOLUME_UP
+cmd 音量ダウン onryo-down VOLUME_DOWN
+
+# other 言葉    反応してはいけない言葉。似た言葉と、ふだん使う言葉を入れる。合成音声で学習に使う
+other パソコン
+other コンビニ
+other コンサート
+other コンテスト
+other ピューマ
+other 会社
+other 海水
+other 開店
+other スタイル
+other スタッフ
+other スカート
+other スター
+other 再会
+other 西洋
+other 天才
+other 先生
+other 定食
+other 提出
+other 停電
+other ストーブ
+other トップ
+other ショップ
+other ステップ
+other 月
+other 次の
+other 名前
+other 手前
+other 駅前
+other 音量
+other 音楽
+other アップ
+other ダウン
+other アップル
+other ダウンロード
+other 温度
+other ありがとう
+other こんにちは
+other 東京
+other 学校
+other はい
+other いいえ
+other それで
+other 今日は暑いですね
+other お茶を飲みましょう
+other 明日の予定を教えて
+
+# unseen 言葉   学習に使わず、知らない言葉に反応しないかを試すためだけの言葉
+unseen コンテナ
+unseen コンプリート
+unseen 会議
+unseen 財布
+unseen 停車
+unseen ストロー
+unseen スタンド
+unseen 次の日
+unseen 前髪
+unseen 音声
+unseen タウン
+unseen カップ
+unseen 猫
+unseen ラジオ
+unseen すみません
+unseen もしもし
+unseen 窓を開けてください
+unseen 少し休みましょう
+unseen そうですね
+unseen キーボード

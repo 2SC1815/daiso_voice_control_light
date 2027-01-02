@@ -255,6 +255,14 @@ get_desc:
 	.ifdef CDC
 	r2 = d_config_end - d_config
 	if (r0 == 2) goto send
+	.ifdef CDC_HID                /* COMポートとHIDを組み合わせるとき。使う側が d_report と d_hid を用意する */
+	r1 = d_report
+	r2 = d_report_end - d_report
+	if (r0 == 0x22) goto send
+	r1 = d_hid
+	r2 = 9
+	if (r0 == 0x21) goto send
+	.endif
 	.else
 	r2 = 34
 	if (r0 == 2) goto send
